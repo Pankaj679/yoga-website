@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga - Embrace Your Inner Peace</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script> <!-- AOS Animation Library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" /> <!-- AOS CSS -->
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">YogaVibes</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-aos="fade-up">Embrace Your Inner Peace with Yoga</h1>
+            <p data-aos="fade-up" data-aos-delay="300">Discover the physical and mental benefits of yoga. Start your journey to a healthier life today!</p>
+            <a href="#about" class="btn" data-aos="fade-up" data-aos-delay="500">Learn More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about" data-aos="fade-up">
+        <h2>About Yoga</h2>
+        <p>Yoga is more than just a physical practice. It is a journey of self-discovery, mental clarity, and spiritual awakening. By engaging in yoga, you can strengthen both your body and mind, while learning to stay calm and centered in the midst of daily challenges.</p>
+        <img src="https://skinnyms.com/wp-content/uploads/2017/03/10-Best-Yoga-Poses-for-Absolute-Beginners.jpg" alt="Yoga Image" class="about-img">
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <h2 data-aos="fade-up">The Benefits of Yoga</h2>
+        <div class="benefits-content">
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="200">
+                <h3>Physical Fitness</h3>
+                <p>Improve your flexibility, strength, and balance through various yoga postures.</p>
+            </div>
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="400">
+                <h3>Mental Clarity</h3>
+                <p>Yoga helps reduce stress and anxiety, promoting peace of mind.</p>
+            </div>
+            <div class="benefit-card" data-aos="flip-left" data-aos-delay="600">
+                <h3>Increased Energy</h3>
+                <p>Regular practice of yoga boosts your energy levels and improves your overall mood.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" data-aos="fade-up">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required><br>
+            <input type="email" id="email" placeholder="Your Email" required><br>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea><br>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 YogaVibes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-in-out',
+            once: true,
+        });
+    </script>
+</body>
+</html>
